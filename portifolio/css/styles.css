@@ -1,0 +1,134 @@
+:root {
+  --color-primary-1: #2f323d;
+  --color-primary-2: #0f1522;
+  --translucid-primary-1: #2f323d;
+  --background-button: #3498db;
+  --hypertext-color: #fff;
+  --comum-text: #737373;
+  --input: #73737375;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  width: 100%;
+  background: var(--color-primary-2);
+  font-family: "Inter", sans-serif;
+}
+
+.logo img {
+  height: 60px;
+  width: 60px;
+  border-radius: 50%;
+}
+
+.header {
+  padding: 10px 50px;
+  position: relative;
+  z-index: 10;
+  background: var(--translucid-primary-1);
+}
+
+.login-body {
+  padding: 60px;
+  z-index: 90;
+  position: relative;
+  max-width: 450px;
+  height: 550px;
+  margin-left: 50%;
+  background: var(--translucid-primary-1);
+  border-radius: 3px;
+  box-sizing: border-box;
+  transform: translateX(-50%);
+  margin-top: 50px;
+}
+
+.login-body h2 {
+  font-size: 32px;
+  color: white;
+  margin-top: 0;
+}
+
+.login-body input {
+  height: 50px;
+  width: 100%;
+  color: white;
+  background-color: #333;
+  border: none;
+  border-radius: 5px;
+  padding-left: border-box;
+  outline: none;
+}
+
+.input-box {
+  margin-bottom: 20px;
+}
+
+.input-box input:hover {
+  background-color: var(--input);
+}
+
+.login-body button {
+  height: 50px;
+  width: 100%;
+  color: white;
+  background-color: var(--background-button);
+  border-radius: 3px;
+  font-weight: bold;
+  font-size: 16px;
+  border: none;
+  margin-bottom: 10px;
+}
+
+.login-body button:hover {
+  background-color: #14486b;
+  cursor: pointer;
+}
+
+.suporte {
+  display: flex;
+  color: #b3b3b3;
+  justify-content: space-between;
+  font-size: 12px;
+  margin-bottom: 5px;
+}
+
+.remember {
+  display: flex;
+}
+
+.remember span {
+  margin-right: 5px;
+  height: 25px;
+  color: var(--comum-text);
+}
+
+.help a {
+  text-decoration: none;
+  color: var(--hypertext-color);
+}
+
+.help a:hover {
+  text-decoration: underline;
+}
+
+.sing-up {
+  color: var(--comum-text);
+  font-size: 14px;
+}
+
+.sing-up a {
+  color: var(--hypertext-color);
+  font-size: 12px;
+  text-decoration: none;
+}
+
+.sing-up a:hover {
+  text-decoration: underline;
+}
+
+.submit a {
+  text-decoration: none;
+  color: #ffffff;
+}

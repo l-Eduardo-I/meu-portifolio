@@ -1,0 +1,110 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500&family=Poppins:wght@100;200;300;400&display=swap");
+
+:root {
+  --color-fundo: #0f1522;
+  --color-detalhes: #2f323d;
+  --primary-text: #e5e7eb;
+  --secondary-text: #a8a8a8;
+  --icons: #262626;
+  --color-neutral-3: #262626;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "poppins", sans-serif;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: var(--color-fundo);
+  font-family: "Inter", sans-serif;
+}
+
+.calculator {
+  background-color: var(--color-neutral-3);
+  color: var(--color-neutral-1);
+  box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.4);
+  border-radius: 8px;
+  padding: 20px;
+  text-align: center;
+}
+
+.input-container {
+  margin: 25px 0px;
+}
+
+.input-group {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.input-group input {
+  background-color: var(--color-detalhes);
+  color: var(--primary-text);
+  padding: 8px;
+  border: 1px solid var(--primary-text);
+  border-radius: 4px;
+  width: 100px;
+  font-size: 16px;
+  text-align: center;
+}
+
+.input-group input:focus-visible {
+  outline: transparent;
+}
+
+.input-group span {
+  padding: 0px 15px;
+  background-color: var(--color-detalhes);
+}
+
+.input-group p {
+  background: var(--primary-text);
+  border-radius: 4px;
+  padding: 10px;
+  width: 100px;
+}
+
+.input-text {
+  margin: 15px 0px;
+}
+
+#calculate {
+  background: var(--secondary-text);
+  border: none;
+  color: var(--primary-text);
+  border-radius: 4px;
+  padding: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+  transition: background-color 0.5s;
+}
+
+#calculate:hover {
+  background-color: var(--color-detalhes);
+}
+
+.back {
+  width: 100px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.back a {
+  text-decoration: none;
+  color: var(--secondary-text);
+}
+
+.back a:hover {
+  transform: scale(1.1);
+}

@@ -1,0 +1,219 @@
+:root {
+  --color-fundo: #0f1522;
+  --color-detalhes: #2f323d;
+
+  --primary-text: #e5e7eb;
+  --secondary-text: #a8a8a8;
+  --icons: #262626;
+}
+
+body {
+  margin: 0;
+  background: var(--color-fundo);
+  font-family: "Inter", sans-serif;
+}
+
+#container {
+  width: 80%;
+  height: 400px;
+  margin: auto;
+  gap: 50px;
+
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+.foto-container {
+  width: 250px;
+  height: 250px;
+  display: flex;
+}
+
+.foto-container .foto {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: #e5e7eb;
+  background-image: url(/portifolio/img/perfil-portifolio.jpeg);
+  background-position: center;
+  background-size: cover;
+}
+
+.info {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.saudacao {
+  color: var(--primary-text);
+  display: flex;
+  justify-content: center;
+}
+
+.form-info {
+  font-size: 30px;
+  color: var(--secondary-text);
+  text-align: left;
+  max-width: 590px;
+}
+
+.texto p {
+  font-size: 18px;
+  color: var(--secondary-text);
+  display: flex;
+  justify-content: center;
+  word-break: break-all;
+}
+
+.social-itens a {
+  color: var(--icons);
+}
+
+.social-itens :hover {
+  color: #14486b;
+}
+
+#projeto {
+  display: flex;
+  justify-content: center;
+  color: var(--primary-text);
+  font-size: 24px;
+}
+
+.meus-projetos {
+  width: 85%;
+  margin: auto;
+  display: grid;
+  gap: 15px;
+  justify-items: center;
+  align-items: center;
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  padding: 16px;
+}
+
+.cont-projeto {
+  background: var(--secondary-text);
+  width: 100%;
+  max-width: 320px;
+  min-height: 220px;
+  border-radius: 10px;
+  padding: 20px;
+  transition: transform 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-direction: column;
+}
+
+.cont-projeto img {
+  border-top-left-radius: 6px;
+  border-top-right-radius: 6px;
+  width: 100%;
+}
+
+.cont-projeto:hover {
+  transform: translateY(-5px);
+}
+
+#linha {
+  width: 80%;
+  height: 1px;
+  background: var(--secondary-text);
+  margin: auto;
+  margin-top: 100px;
+}
+
+#conectar {
+  display: flex;
+  justify-content: center;
+  color: var(--primary-text);
+  font-size: 20px;
+}
+
+footer p {
+  color: var(--secondary-text);
+  display: flex;
+  justify-content: center;
+  font-size: 12px;
+}
+
+.back {
+  width: 100px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.back a {
+  text-decoration: none;
+  color: var(--secondary-text);
+}
+
+.back a:hover {
+  transform: scale(1.1);
+}
+
+.contatos {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  max-width: 600px;
+  margin: auto;
+  margin-top: 40px;
+}
+
+.contatos-item {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  color: var(--secondary-text);
+}
+
+footer {
+  margin-top: 32px;
+}
+
+.social-itens-footer a {
+  color: var(--secondary-text);
+}
+
+.social-itens-footer {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+  gap: 12px;
+}
+
+.social-itens-footer :hover {
+  color: #14486b;
+}
+
+.verificado {
+  width: 100%;
+  height: 30px;
+  background: var(--color-detalhes);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 40px;
+}
+
+.verificado p {
+  font-size: 10px;
+  color: var(--secondary-text);
+}
+
+.submit-p1 {
+  width: 300px;
+  height: 30px;
+  background-color: rgb(59, 59, 177);
+  border-radius: 5px;
+}
